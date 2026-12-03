@@ -3,10 +3,6 @@
 Dashboard de análise de dados dos cidadãos de um bairro, com cartões
 de resumo e gráfico de evolução mensal. Responsivo e feito com Next.js.
 
-🔗 **Demo:** https://bi-da-banda.vercel.app
-
-![Dashboard](./docs/dashboard.png)
-
 > Os dados apresentados são fictícios, apenas para demonstração.
 
 ## Funcionalidades
